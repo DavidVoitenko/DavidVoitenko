@@ -4,9 +4,9 @@ I build desktop apps and command-line tools for developers, video editors and Te
 
 ## [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench)
 
-Test proxies against your own services, compare response times and export a ranked list. Use the desktop app, CLI or Docker.
+Finds free proxies, checks them on the site you need and lets you use them right away. Have your own or paid proxies? It checks those as well. Free and open source, for Windows, macOS and Linux. If you like it, a star on GitHub helps.
 
-[Download](https://github.com/DavidVoitenko/proxy-workbench/releases/latest) · [Project website](https://davidvoitenko.github.io/proxy-workbench/)
+[Download](https://github.com/DavidVoitenko/proxy-workbench/releases/latest) · [Project website](https://davidvoitenko.github.io/proxy-workbench/) · [Small tasks for a first pull request](https://github.com/DavidVoitenko/proxy-workbench/labels/good%20first%20issue)
 
 ## [Codex Pool Profiles](https://github.com/DavidVoitenko/codex-pool-profiles)
 
