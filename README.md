@@ -4,9 +4,11 @@ I build desktop apps and command-line tools for developers, video editors and Te
 
 ## [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench)
 
-Finds free proxies, checks them on the site you need and lets you use them right away. Have your own or paid proxies? It checks those as well. Free and open source, for Windows, macOS and Linux. If you like it, a star on GitHub helps.
+**Free VPN and free proxies in one open-source app.** One button, no account: the app looks for a free server that answers and connects you. It also finds free proxies, checks them on the sites you need and gives your programs one address. Have your own server or paid proxies? Paste them the way the seller sent them.
 
-[Download](https://github.com/DavidVoitenko/proxy-workbench/releases/latest) · [Project website](https://davidvoitenko.github.io/proxy-workbench/) · [Small tasks for a first pull request](https://github.com/DavidVoitenko/proxy-workbench/labels/good%20first%20issue)
+For Windows, macOS, Linux and Android. An iPhone connects with the help of the computer. If you like it, a star on GitHub helps.
+
+[Download](https://github.com/DavidVoitenko/proxy-workbench/releases/latest) · [Website in 12 languages](https://davidvoitenko.github.io/proxy-workbench/) · [How safe is it?](https://github.com/DavidVoitenko/proxy-workbench#know) · [What comes next](https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/development/next.md#en) · [Small tasks for a first pull request](https://github.com/DavidVoitenko/proxy-workbench/labels/good%20first%20issue)
 
 ## [Codex Pool Profiles](https://github.com/DavidVoitenko/codex-pool-profiles)
 
