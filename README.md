@@ -8,7 +8,7 @@ I build desktop apps and command-line tools for developers, video editors and Te
 
 For Windows, macOS, Linux and Android. An iPhone connects with the help of the computer. If you like it, a star on GitHub helps.
 
-[Download](https://github.com/DavidVoitenko/proxy-workbench/releases/latest) · [Website](https://davidvoitenko.github.io/proxy-workbench/) · [YouTube](https://www.youtube.com/@ProxyWorkbench) · [How safe is it?](https://github.com/DavidVoitenko/proxy-workbench#know) · [What comes next](https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/development/next.md#en) · [Small tasks for a first pull request](https://github.com/DavidVoitenko/proxy-workbench/labels/good%20first%20issue)
+[Download](https://github.com/DavidVoitenko/proxy-workbench/releases/latest) · [Website](https://davidvoitenko.github.io/proxy-workbench/) · [YouTube](https://www.youtube.com/@ProxyWorkbench) · [TikTok](https://www.tiktok.com/@proxyworkbench) · [Instagram](https://www.instagram.com/proxyworkbench/) · [How safe is it?](https://github.com/DavidVoitenko/proxy-workbench#know) · [What comes next](https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/development/next.md#en) · [Small tasks for a first pull request](https://github.com/DavidVoitenko/proxy-workbench/labels/good%20first%20issue)
 
 ## [Codex Pool Profiles](https://github.com/DavidVoitenko/codex-pool-profiles)
 
